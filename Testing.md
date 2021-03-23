@@ -1,7 +1,6 @@
 ## Content
 
 * [Inference](../wiki/Inference)
-* [GradCam](../wiki/GradCam)
 * [Results](../wiki/Test-Results)
 
 
