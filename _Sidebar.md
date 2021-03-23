@@ -1,10 +1,6 @@
 **[Home](../wiki)**
 
 **[Dataset Preprocessing](../wiki/Dataset-Preprocessing)**
-* [Using the simulation](../wiki/Using-the-simulation)
-* [Preprocessing](../wiki/Preprocessing)
-* [Checking](../wiki/Checking)
-
 
 **[Training](../wiki/Training)**
 * [Setting up the environment](../wiki/Setting-up-the-environment)
